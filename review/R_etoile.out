@@ -1,0 +1,8 @@
+rho=1: R_*~4.0018 (n double 4.0018) tau*b=50.053, garanti max(h,2-1/rho)=4.000
+rho=1.2: R_*~3.9720 (n double 3.9720) tau*b=13.549, garanti max(h,2-1/rho)=3.537
+rho=2: R_*~3.7325 (n double 3.7325) tau*b=4.873, garanti max(h,2-1/rho)=2.598
+rho=5: R_*~3.2023 (n double 3.2023) tau*b=3.586, garanti max(h,2-1/rho)=1.800
+rho=10: R_*~2.8759 (n double 2.8759) tau*b=3.740, garanti max(h,2-1/rho)=1.900
+rho=30: R_*~2.5188 (n double 2.5188) tau*b=4.692, garanti max(h,2-1/rho)=1.967
+rho=100: R_*~2.2905 (n double 2.2905) tau*b=6.860, garanti max(h,2-1/rho)=1.990
+rho=1000: R_*~2.0965 (n double 2.0965) tau*b=16.959, garanti max(h,2-1/rho)=1.999

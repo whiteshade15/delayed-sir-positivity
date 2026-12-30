@@ -1,0 +1,12 @@
+A rho=0.1 lam=1.0: min(S,1-umax)=0.00000 umax=0.92131 R0/h=0.667 tau=50.12
+A rho=0.1 lam=1.15: min(S,1-umax)=-0.00000 umax=0.99505 R0/h=0.575 tau=50.04
+A rho=0.5 lam=1.0: min(S,1-umax)=0.00000 umax=0.96219 R0/h=0.526 tau=50.12
+A rho=0.5 lam=1.15: min(S,1-umax)=0.00007 umax=0.99993 R0/h=0.113 tau=0.03
+A rho=1 lam=1.0: min(S,1-umax)=0.00007 umax=0.99993 R0/h=1.000 tau=4.62
+A rho=1 lam=1.15: min(S,1-umax)=0.00007 umax=0.99993 R0/h=1.000 tau=12.80
+A rho=2 lam=1.0: min(S,1-umax)=0.00000 umax=0.99923 R0/h=0.316 tau=50.12
+A rho=2 lam=1.15: min(S,1-umax)=0.00027 umax=0.99973 R0/h=0.113 tau=0.03
+A rho=5 lam=1.0: min(S,1-umax)=-0.00000 umax=0.99888 R0/h=0.312 tau=50.11
+A rho=5 lam=1.15: min(S,1-umax)=-0.00000 umax=0.99718 R0/h=0.713 tau=49.99
+A rho=30 lam=1.0: min(S,1-umax)=-0.00000 umax=0.99514 R0/h=0.506 tau=50.07
+A rho=30 lam=1.15: min(S,1-umax)=0.00000 umax=0.99794 R0/h=0.552 tau=50.11

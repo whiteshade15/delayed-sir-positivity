@@ -1,0 +1,21 @@
+A: 400 draws, failures 0 min S 1.25e-03
+E: 400 draws, failures 0 min S 7.15e-02
+D: 300 draws, failures 0
+B: R0 4.05 tau=60: min S on [0,2tau] -0.0125 limit 1-R0/4 = -0.012499999999999956
+B: R0 4.5 tau=60: min S on [0,2tau] -0.125 limit 1-R0/4 = -0.125
+B: R0 6 tau=60: min S on [0,2tau] -0.5 limit 1-R0/4 = -0.5
+C: R0 2.0 b/a 100.0 min S 0.1233
+C: R0 2.0 b/a 10000.0 min S -0.0195
+C: R0 2.0 b/a 1000000.0 min S -0.0378
+C: R0 2.1 b/a 100.0 min S 0.0709
+C: R0 2.1 b/a 10000.0 min S -0.0611
+C: R0 2.1 b/a 1000000.0 min S -0.0788
+C: R0 3 b/a 100.0 min S -0.1456
+C: R0 3 b/a 10000.0 min S -0.3793
+C: R0 3 b/a 1000000.0 min S -0.4047
+identity: residual 1.7336265756284774e-10
+no demography, critical R0 by b*tau: {0.5: 3.169, 1: 2.623, 5: 2.135, 30: 2.023, 300: 2.002}
+b/a=1: guaranteed below 4.000, loss observed from 4.000, Altmann-Rupp at most 4.000
+b/a=2: guaranteed below 2.598, loss observed from 3.735, Altmann-Rupp at most 2.000
+b/a=10: guaranteed below 1.900, loss observed from 2.876, Altmann-Rupp at most 0.400
+b/a=100: guaranteed below 1.990, loss observed from 2.292, Altmann-Rupp at most 0.040
